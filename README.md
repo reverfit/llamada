@@ -1,5 +1,10 @@
 # Llamada
 
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.gif" width="300" alt="Claude Code llama al iPhone y se le contesta hablando"></a><br>
+  <a href="docs/demo.mp4">Vídeo con sonido · Video with sound</a>
+</p>
+
 **Tu Claude Code te llama al iPhone y al Apple Watch.** *(English below.)*
 
 Cuando un chat de Claude Code acaba con una pregunta para ti y no contestas por escrito en un minuto, te suena el iPhone como una llamada de verdad (CallKit). Descuelgas, una voz te lee la pregunta y contestas hablando: tu respuesta llega al chat como si la hubieras escrito, y el chat te contesta por teléfono. También puedes llamar tú a tus chats desde la app.
@@ -88,3 +93,5 @@ You need an Apple Developer account, a Supabase project, Xcode and XcodeGen.
 ## Licencia / License
 
 MIT. Ver / see `LICENSE`.
+
+Música del vídeo / Video music: «Inspiring Cinematic Music», Tunetank (Pixabay Content License).
