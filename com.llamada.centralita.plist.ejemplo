@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Cambia TU_USUARIO y la ruta de python3, cópialo a ~/Library/LaunchAgents/com.llamada.centralita.plist
+     y actívalo con: launchctl load ~/Library/LaunchAgents/com.llamada.centralita.plist -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.llamada.centralita</string>
+  <key>ProgramArguments</key><array><string>/opt/homebrew/bin/python3</string><string>/Users/TU_USUARIO/llamada/centralita.py</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>20</integer>
+  <key>EnvironmentVariables</key><dict>
+    <key>PATH</key><string>/Users/TU_USUARIO/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>LANG</key><string>es_ES.UTF-8</string>
+  </dict>
+  <key>StandardOutPath</key><string>/Users/TU_USUARIO/llamada/registro/centralita.log</string>
+  <key>StandardErrorPath</key><string>/Users/TU_USUARIO/llamada/registro/centralita.log</string>
+</dict></plist>
